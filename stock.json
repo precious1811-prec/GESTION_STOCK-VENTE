@@ -1,0 +1,160 @@
+{
+  "P005": {
+    "nom": "GOMME",
+    "quantite": 20,
+    "date_ajout": "06/05/2026 19:49",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 247,
+        "date": "06/05/2026 19:49"
+      },
+      {
+        "action": "Retrait",
+        "quantite": 244,
+        "date": "06/05/2026 19:53"
+      },
+      {
+        "action": "Retrait",
+        "quantite": 1,
+        "date": "06/05/2026 20:15"
+      },
+      {
+        "action": "Retrait",
+        "quantite": 1,
+        "date": "07/05/2026 10:03"
+      },
+      {
+        "action": "Ajout",
+        "quantite": 19,
+        "date": "09/05/2026 07:56"
+      }
+    ]
+  },
+  "P006": {
+    "nom": "LATTE",
+    "quantite": 6,
+    "date_ajout": "06/05/2026 19:57",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 233,
+        "date": "06/05/2026 19:57"
+      },
+      {
+        "action": "Retrait",
+        "quantite": 33,
+        "date": "07/05/2026 22:15"
+      },
+      {
+        "action": "Retrait",
+        "quantite": 195,
+        "date": "10/05/2026 14:30"
+      },
+      {
+        "action": "Ajout",
+        "quantite": 1,
+        "date": "10/05/2026 14:32"
+      }
+    ]
+  },
+  "P007": {
+    "nom": "STYLO",
+    "quantite": 453,
+    "date_ajout": "06/05/2026 20:11",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 453,
+        "date": "06/05/2026 20:11"
+      }
+    ]
+  },
+  "P012": {
+    "nom": "PAPIER-DIPLIC",
+    "quantite": 454,
+    "date_ajout": "09/05/2026 07:55",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 500,
+        "date": "09/05/2026 07:55"
+      },
+      {
+        "action": "Retrait",
+        "quantite": 46,
+        "date": "09/05/2026 08:02"
+      }
+    ]
+  },
+  "P0013": {
+    "nom": "SAC_A_DOS",
+    "quantite": 66,
+    "date_ajout": "09/05/2026 07:56",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 66,
+        "date": "09/05/2026 07:56"
+      }
+    ]
+  },
+  "P014": {
+    "nom": "CHAUSSURE",
+    "quantite": 32,
+    "date_ajout": "09/05/2026 07:57",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 34,
+        "date": "09/05/2026 07:57"
+      },
+      {
+        "action": "Retrait",
+        "quantite": 2,
+        "date": "09/05/2026 08:05"
+      }
+    ]
+  },
+  "P015": {
+    "nom": "CHAUSSETTES",
+    "quantite": 100,
+    "date_ajout": "09/05/2026 07:58",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 100,
+        "date": "09/05/2026 07:58"
+      }
+    ]
+  },
+  "P016": {
+    "nom": "UNIFORME",
+    "quantite": 44,
+    "date_ajout": "09/05/2026 08:00",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 67,
+        "date": "09/05/2026 08:00"
+      },
+      {
+        "action": "Retrait",
+        "quantite": 23,
+        "date": "09/05/2026 08:04"
+      }
+    ]
+  },
+  "P017": {
+    "nom": "CAR G63",
+    "quantite": 2,
+    "date_ajout": "10/05/2026 14:34",
+    "historique": [
+      {
+        "action": "Création",
+        "quantite": 2,
+        "date": "10/05/2026 14:34"
+      }
+    ]
+  }
+}
